@@ -8,7 +8,7 @@ import time
 import telebot
 from telebot import types
 
-TOKEN ="9076655464:AAGD1K2kjpNq2Py_xrXl80NG0sQuXopa13E"
+TOKEN = "9076655464:AAGD1K2kjpNq2Py_xrXl80NG0sQuXopa13E"
 BOT_USERNAME = "archa_new_bot"
 BASE_WEB_APP_URL = "https://sherozbeknormatov777-create.github.io/archa-app/"
 DATA_FILE = "users_data.json"
